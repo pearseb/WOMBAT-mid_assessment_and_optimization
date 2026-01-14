@@ -1,0 +1,656 @@
+ACCESS-OM2
+1900 1 1 0 0 0
+
+#########################################################################################################
+#                                                                                                       #
+# DO NOT EDIT! Instead, edit diag_table_source.yaml and run make_diag_table.py to re-generate this file #
+#                                                                                                       #
+#########################################################################################################
+
+
+# static 2d grid data
+
+
+# yearly 3d fields
+
+
+# yearly 3d squared fields
+
+
+# monthly 3d fields
+
+
+# monthly 2d fields
+
+
+# monthly 2d fields with different reduction methods
+
+
+# daily 2d fields
+
+
+# monthly scalar timeseries
+
+"ocean-scalar-1-monthly-ym%4yr%2mo", 1, "months", 1, "days", "time", 1, "years"
+"ocean_model", "salt_global_ave", "salt_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "salt_surface_ave", "salt_surface_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "temp_global_ave", "temp_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "temp_surface_ave", "temp_surface_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "no3_global_ave", "no3_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "nh4_global_ave", "nh4_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "sil_global_ave", "sil_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "o2_global_ave", "o2_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "fe_global_ave", "fe_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "dic_global_ave", "dic_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "dicr_global_ave", "dicr_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "dicp_global_ave", "dicp_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "alk_global_ave", "alk_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "caco3_global_ave", "caco3_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "phy_global_ave", "phy_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "pchl_global_ave", "pchl_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "dia_global_ave", "dia_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "dchl_global_ave", "dchl_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "zoo_global_ave", "zoo_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "mes_global_ave", "mes_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "det_global_ave", "det_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "bdet_global_ave", "bdet_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "doc_global_ave", "doc_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "don_global_ave", "don_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+"ocean_model", "bac_global_ave", "bac_global_ave", "ocean-scalar-1-monthly-ym%4yr%2mo", "all", "average", "none", 1
+
+
+# monthly 2d snapshots
+
+
+# monthly 3d snapshots
+
+
+# monthly 3d prognostic BGC fields
+
+"oceanbgc-3d-alk-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "alk", "alk", "oceanbgc-3d-alk-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-caco3-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "caco3", "caco3", "oceanbgc-3d-caco3-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-det-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "det", "det", "oceanbgc-3d-det-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-detfe-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "detfe", "detfe", "oceanbgc-3d-detfe-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bdet-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bdet", "bdet", "oceanbgc-3d-bdet-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bdetfe-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bdetfe", "bdetfe", "oceanbgc-3d-bdetfe-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bdetsi-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bdetsi", "bdetsi", "oceanbgc-3d-bdetsi-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-doc-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "doc", "doc", "oceanbgc-3d-doc-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-don-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "don", "don", "oceanbgc-3d-don-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-nosdoc-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "nosdoc", "nosdoc", "oceanbgc-3d-nosdoc-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bac1-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac1", "bac1", "oceanbgc-3d-bac1-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bac2-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac2", "bac2", "oceanbgc-3d-bac2-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-aoa-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "aoa", "aoa", "oceanbgc-3d-aoa-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-dic-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dic", "dic", "oceanbgc-3d-dic-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-dicr-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dicr", "dicr", "oceanbgc-3d-dicr-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-dicp-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dicp", "dicp", "oceanbgc-3d-dicp-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-fe-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "fe", "fe", "oceanbgc-3d-fe-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-afe-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "afe", "afe", "oceanbgc-3d-afe-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bafe-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bafe", "bafe", "oceanbgc-3d-bafe-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-no3-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "no3", "no3", "oceanbgc-3d-no3-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-nh4-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "nh4", "nh4", "oceanbgc-3d-nh4-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-sil-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "sil", "sil", "oceanbgc-3d-sil-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-o2-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "o2", "o2", "oceanbgc-3d-o2-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-n2o-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "n2o", "n2o", "oceanbgc-3d-n2o-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-phy-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "phy", "phy", "oceanbgc-3d-phy-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-phyfe-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "phyfe", "phyfe", "oceanbgc-3d-phyfe-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-pchl-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "pchl", "pchl", "oceanbgc-3d-pchl-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-dia-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dia", "dia", "oceanbgc-3d-dia-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-diafe-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "diafe", "diafe", "oceanbgc-3d-diafe-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-diasi-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "diasi", "diasi", "oceanbgc-3d-diasi-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-dchl-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dchl", "dchl", "oceanbgc-3d-dchl-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-zoo-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "zoo", "zoo", "oceanbgc-3d-zoo-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-mes-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "mes", "mes", "oceanbgc-3d-mes-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-zoofe-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "zoofe", "zoofe", "oceanbgc-3d-zoofe-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-mesfe-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "mesfe", "mesfe", "oceanbgc-3d-mesfe-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+
+# monthly scalar prognostic BGC fields
+
+"oceanbgc-scalar-alk_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "alk_global_ave", "alk_global_ave", "oceanbgc-scalar-alk_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-caco3_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "caco3_global_ave", "caco3_global_ave", "oceanbgc-scalar-caco3_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-det_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "det_global_ave", "det_global_ave", "oceanbgc-scalar-det_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-bdet_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bdet_global_ave", "bdet_global_ave", "oceanbgc-scalar-bdet_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-doc_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "doc_global_ave", "doc_global_ave", "oceanbgc-scalar-doc_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-don_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "don_global_ave", "don_global_ave", "oceanbgc-scalar-don_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-bac_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac_global_ave", "bac_global_ave", "oceanbgc-scalar-bac_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-dic_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dic_global_ave", "dic_global_ave", "oceanbgc-scalar-dic_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-dicr_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dicr_global_ave", "dicr_global_ave", "oceanbgc-scalar-dicr_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-dicp_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dicp_global_ave", "dicp_global_ave", "oceanbgc-scalar-dicp_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-fe_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "fe_global_ave", "fe_global_ave", "oceanbgc-scalar-fe_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-no3_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "no3_global_ave", "no3_global_ave", "oceanbgc-scalar-no3_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-nh4_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "nh4_global_ave", "nh4_global_ave", "oceanbgc-scalar-nh4_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-sil_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "sil_global_ave", "sil_global_ave", "oceanbgc-scalar-sil_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-o2_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "o2_global_ave", "o2_global_ave", "oceanbgc-scalar-o2_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-phy_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "phy_global_ave", "phy_global_ave", "oceanbgc-scalar-phy_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-pchl_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "pchl_global_ave", "pchl_global_ave", "oceanbgc-scalar-pchl_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-dia_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dia_global_ave", "dia_global_ave", "oceanbgc-scalar-dia_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-dchl_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dchl_global_ave", "dchl_global_ave", "oceanbgc-scalar-dchl_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-zoo_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "zoo_global_ave", "zoo_global_ave", "oceanbgc-scalar-zoo_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-mes_global_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "mes_global_ave", "mes_global_ave", "oceanbgc-scalar-mes_global_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-alk_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "alk_surface_ave", "alk_surface_ave", "oceanbgc-scalar-alk_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-caco3_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "caco3_surface_ave", "caco3_surface_ave", "oceanbgc-scalar-caco3_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-det_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "det_surface_ave", "det_surface_ave", "oceanbgc-scalar-det_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-bdet_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bdet_surface_ave", "bdet_surface_ave", "oceanbgc-scalar-bdet_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-doc_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "doc_surface_ave", "doc_surface_ave", "oceanbgc-scalar-doc_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-don_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "don_surface_ave", "don_surface_ave", "oceanbgc-scalar-don_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-bac_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac_surface_ave", "bac_surface_ave", "oceanbgc-scalar-bac_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-dic_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dic_surface_ave", "dic_surface_ave", "oceanbgc-scalar-dic_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-dicr_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dicr_surface_ave", "dicr_surface_ave", "oceanbgc-scalar-dicr_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-dicp_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dicp_surface_ave", "dicp_surface_ave", "oceanbgc-scalar-dicp_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-fe_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "fe_surface_ave", "fe_surface_ave", "oceanbgc-scalar-fe_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-no3_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "no3_surface_ave", "no3_surface_ave", "oceanbgc-scalar-no3_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-nh4_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "nh4_surface_ave", "nh4_surface_ave", "oceanbgc-scalar-nh4_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-sil_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "sil_surface_ave", "sil_surface_ave", "oceanbgc-scalar-sil_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-o2_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "o2_surface_ave", "o2_surface_ave", "oceanbgc-scalar-o2_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-phy_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "phy_surface_ave", "phy_surface_ave", "oceanbgc-scalar-phy_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-pchl_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "pchl_surface_ave", "pchl_surface_ave", "oceanbgc-scalar-pchl_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-dia_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dia_surface_ave", "dia_surface_ave", "oceanbgc-scalar-dia_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-dchl_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dchl_surface_ave", "dchl_surface_ave", "oceanbgc-scalar-dchl_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-zoo_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "zoo_surface_ave", "zoo_surface_ave", "oceanbgc-scalar-zoo_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-scalar-mes_surface_ave-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "mes_surface_ave", "mes_surface_ave", "oceanbgc-scalar-mes_surface_ave-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+
+# daily 3d prognostic BGC fields
+
+
+# monthly 3d diagnostic BGC fields
+
+"oceanbgc-3d-npp3d-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "npp3d", "npp3d", "oceanbgc-3d-npp3d-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-regpp3d-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "regpp3d", "regpp3d", "oceanbgc-3d-regpp3d-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-zprod_gross-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "zprod_gross", "zprod_gross", "oceanbgc-3d-zprod_gross-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-radbio-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "radbio", "radbio", "oceanbgc-3d-radbio-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-phy_mu-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "phy_mu", "phy_mu", "oceanbgc-3d-phy_mu-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-phy_lpar-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "phy_lpar", "phy_lpar", "oceanbgc-3d-phy_lpar-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-phy_lnit-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "phy_lnit", "phy_lnit", "oceanbgc-3d-phy_lnit-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-phy_lnh4-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "phy_lnh4", "phy_lnh4", "oceanbgc-3d-phy_lnh4-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-phy_lno3-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "phy_lno3", "phy_lno3", "oceanbgc-3d-phy_lno3-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-phy_lfer-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "phy_lfer", "phy_lfer", "oceanbgc-3d-phy_lfer-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-phy_dfeupt-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "phy_dfeupt", "phy_dfeupt", "oceanbgc-3d-phy_dfeupt-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-dia_mu-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dia_mu", "dia_mu", "oceanbgc-3d-dia_mu-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-dia_lpar-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dia_lpar", "dia_lpar", "oceanbgc-3d-dia_lpar-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-dia_lnh4-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dia_lnh4", "dia_lnh4", "oceanbgc-3d-dia_lnh4-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-dia_lno3-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dia_lno3", "dia_lno3", "oceanbgc-3d-dia_lno3-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-dia_lfer-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dia_lfer", "dia_lfer", "oceanbgc-3d-dia_lfer-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-dia_lsil-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dia_lsil", "dia_lsil", "oceanbgc-3d-dia_lsil-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-dia_dfeupt-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dia_dfeupt", "dia_dfeupt", "oceanbgc-3d-dia_dfeupt-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-dia_silupt-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dia_silupt", "dia_silupt", "oceanbgc-3d-dia_silupt-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-feIII-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "feIII", "feIII", "oceanbgc-3d-feIII-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-felig-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "felig", "felig", "oceanbgc-3d-felig-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-fecol-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "fecol", "fecol", "oceanbgc-3d-fecol-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-fesources-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "fesources", "fesources", "oceanbgc-3d-fesources-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-fesinks-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "fesinks", "fesinks", "oceanbgc-3d-fesinks-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-htotal-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "htotal", "htotal", "oceanbgc-3d-htotal-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-omega_ara-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "omega_ara", "omega_ara", "oceanbgc-3d-omega_ara-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-omega_cal-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "omega_cal", "omega_cal", "oceanbgc-3d-omega_cal-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-co3-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "co3", "co3", "oceanbgc-3d-co3-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-pic2poc-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "pic2poc", "pic2poc", "oceanbgc-3d-pic2poc-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-phygrow-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "phygrow", "phygrow", "oceanbgc-3d-phygrow-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-phydoc-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "phydoc", "phydoc", "oceanbgc-3d-phydoc-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-diagrow-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "diagrow", "diagrow", "oceanbgc-3d-diagrow-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-diadoc-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "diadoc", "diadoc", "oceanbgc-3d-diadoc-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-zooeps-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "zooeps", "zooeps", "oceanbgc-3d-zooeps-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-zoograzbac1-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "zoograzbac1", "zoograzbac1", "oceanbgc-3d-zoograzbac1-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-zoograzbac2-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "zoograzbac2", "zoograzbac2", "oceanbgc-3d-zoograzbac2-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-zoograzaoa-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "zoograzaoa", "zoograzaoa", "oceanbgc-3d-zoograzaoa-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-zoograzphy-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "zoograzphy", "zoograzphy", "oceanbgc-3d-zoograzphy-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-zoograzdia-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "zoograzdia", "zoograzdia", "oceanbgc-3d-zoograzdia-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-zoograzdet-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "zoograzdet", "zoograzdet", "oceanbgc-3d-zoograzdet-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-zooassife-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "zooassife", "zooassife", "oceanbgc-3d-zooassife-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-meseps-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "meseps", "meseps", "oceanbgc-3d-meseps-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-mesgrazbac1-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "mesgrazbac1", "mesgrazbac1", "oceanbgc-3d-mesgrazbac1-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-mesgrazbac2-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "mesgrazbac2", "mesgrazbac2", "oceanbgc-3d-mesgrazbac2-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-mesgrazaoa-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "mesgrazaoa", "mesgrazaoa", "oceanbgc-3d-mesgrazaoa-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-mesgrazphy-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "mesgrazphy", "mesgrazphy", "oceanbgc-3d-mesgrazphy-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-mesgrazdia-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "mesgrazdia", "mesgrazdia", "oceanbgc-3d-mesgrazdia-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-mesgrazdet-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "mesgrazdet", "mesgrazdet", "oceanbgc-3d-mesgrazdet-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-mesgrazbdet-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "mesgrazbdet", "mesgrazbdet", "oceanbgc-3d-mesgrazbdet-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-mesgrazzoo-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "mesgrazzoo", "mesgrazzoo", "oceanbgc-3d-mesgrazzoo-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-mesassife-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "mesassife", "mesassife", "oceanbgc-3d-mesassife-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-reminr-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "reminr", "reminr", "oceanbgc-3d-reminr-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-doc1remi-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "doc1remi", "doc1remi", "oceanbgc-3d-doc1remi-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-don1remi-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "don1remi", "don1remi", "oceanbgc-3d-don1remi-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-don1assi-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "don1assi", "don1assi", "oceanbgc-3d-don1assi-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-detremi-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "detremi", "detremi", "oceanbgc-3d-detremi-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bdetremi-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bdetremi", "bdetremi", "oceanbgc-3d-bdetremi-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-dissrat-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dissrat", "dissrat", "oceanbgc-3d-dissrat-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-caldiss-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "caldiss", "caldiss", "oceanbgc-3d-caldiss-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bac_ydon-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac_ydon", "bac_ydon", "oceanbgc-3d-bac_ydon-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bac1grow-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac1grow", "bac1grow", "oceanbgc-3d-bac1grow-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bac1_mu-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac1_mu", "bac1_mu", "oceanbgc-3d-bac1_mu-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bac1_ydoc-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac1_ydoc", "bac1_ydoc", "oceanbgc-3d-bac1_ydoc-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bac1_lnit-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac1_lnit", "bac1_lnit", "oceanbgc-3d-bac1_lnit-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bac1_lfer-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac1_lfer", "bac1_lfer", "oceanbgc-3d-bac1_lfer-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bac1_fanaer-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac1_fanaer", "bac1_fanaer", "oceanbgc-3d-bac1_fanaer-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bac1deni-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac1deni", "bac1deni", "oceanbgc-3d-bac1deni-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bac1unh4-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac1unh4", "bac1unh4", "oceanbgc-3d-bac1unh4-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bac2_fanaer-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac2_fanaer", "bac2_fanaer", "oceanbgc-3d-bac2_fanaer-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bac2deni-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bac2deni", "bac2deni", "oceanbgc-3d-bac2deni-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-nitrfix-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "nitrfix", "nitrfix", "oceanbgc-3d-nitrfix-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-ammox-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "ammox", "ammox", "oceanbgc-3d-ammox-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-anammox-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "anammox", "anammox", "oceanbgc-3d-anammox-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-det_vmove-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "det_vmove", "det_vmove", "oceanbgc-3d-det_vmove-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-bdet_vmove-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "bdet_vmove", "bdet_vmove", "oceanbgc-3d-bdet_vmove-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-caco3_vmove-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "caco3_vmove", "caco3_vmove", "oceanbgc-3d-caco3_vmove-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-nosdoc_overflow-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "nosdoc_overflow", "nosdoc_overflow", "oceanbgc-3d-nosdoc_overflow-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-nosdoc_excretion-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "nosdoc_excretion", "nosdoc_excretion", "oceanbgc-3d-nosdoc_excretion-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-nosdoc_phylysis-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "nosdoc_phylysis", "nosdoc_phylysis", "oceanbgc-3d-nosdoc_phylysis-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-nosdoc_baclysis-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "nosdoc_baclysis", "nosdoc_baclysis", "oceanbgc-3d-nosdoc_baclysis-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-3d-nosdoc_dethydro-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "nosdoc_dethydro", "nosdoc_dethydro", "oceanbgc-3d-nosdoc_dethydro-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+
+# monthly 2d diagnostic BGC fields
+
+"oceanbgc-2d-pco2-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "pco2", "pco2", "oceanbgc-2d-pco2-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-det_sed_remin-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "det_sed_remin", "det_sed_remin", "oceanbgc-2d-det_sed_remin-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-det_sed_depst-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "det_sed_depst", "det_sed_depst", "oceanbgc-2d-det_sed_depst-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-det_sed_denit-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "det_sed_denit", "det_sed_denit", "oceanbgc-2d-det_sed_denit-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-det_sed_bury-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "det_sed_bury", "det_sed_bury", "oceanbgc-2d-det_sed_bury-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-fbury-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "fbury", "fbury", "oceanbgc-2d-fbury-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-fdenit-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "fdenit", "fdenit", "oceanbgc-2d-fdenit-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-detfe_sed_remin-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "detfe_sed_remin", "detfe_sed_remin", "oceanbgc-2d-detfe_sed_remin-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-detfe_sed_depst-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "detfe_sed_depst", "detfe_sed_depst", "oceanbgc-2d-detfe_sed_depst-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-detfe_sed_bury-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "detfe_sed_bury", "detfe_sed_bury", "oceanbgc-2d-detfe_sed_bury-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-detsi_sed_remin-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "detsi_sed_remin", "detsi_sed_remin", "oceanbgc-2d-detsi_sed_remin-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-detsi_sed_depst-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "detsi_sed_depst", "detsi_sed_depst", "oceanbgc-2d-detsi_sed_depst-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-detsi_sed_bury-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "detsi_sed_bury", "detsi_sed_bury", "oceanbgc-2d-detsi_sed_bury-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-caco3_sed_remin-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "caco3_sed_remin", "caco3_sed_remin", "oceanbgc-2d-caco3_sed_remin-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-caco3_sed_depst-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "caco3_sed_depst", "caco3_sed_depst", "oceanbgc-2d-caco3_sed_depst-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-caco3_sed_bury-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "caco3_sed_bury", "caco3_sed_bury", "oceanbgc-2d-caco3_sed_bury-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-o2_stf-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "o2_stf", "o2_stf", "oceanbgc-2d-o2_stf-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-n2o_stf-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "n2o_stf", "n2o_stf", "oceanbgc-2d-n2o_stf-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-n2o_csurf-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "n2o_csurf", "n2o_csurf", "oceanbgc-2d-n2o_csurf-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-dic_stf-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dic_stf", "dic_stf", "oceanbgc-2d-dic_stf-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-dic_csurf-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "dic_csurf", "dic_csurf", "oceanbgc-2d-dic_csurf-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-fe_stf-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "fe_stf", "fe_stf", "oceanbgc-2d-fe_stf-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-nh4_btf-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "nh4_btf", "nh4_btf", "oceanbgc-2d-nh4_btf-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-no3_btf-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "no3_btf", "no3_btf", "oceanbgc-2d-no3_btf-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-sil_btf-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "sil_btf", "sil_btf", "oceanbgc-2d-sil_btf-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-det_sediment-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "det_sediment", "det_sediment", "oceanbgc-2d-det_sediment-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-detfe_sediment-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "detfe_sediment", "detfe_sediment", "oceanbgc-2d-detfe_sediment-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-detsi_sediment-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "detsi_sediment", "detsi_sediment", "oceanbgc-2d-detsi_sediment-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-caco3_sediment-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "caco3_sediment", "caco3_sediment", "oceanbgc-2d-caco3_sediment-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-zeuphot-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "zeuphot", "zeuphot", "oceanbgc-2d-zeuphot-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-sedhtotal-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "sedhtotal", "sedhtotal", "oceanbgc-2d-sedhtotal-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-sedco3-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "sedco3", "sedco3", "oceanbgc-2d-sedco3-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+"oceanbgc-2d-sedomega_cal-1-monthly-mean-y%4yr", 1, "months", 1, "days", "time", 1, "years"
+"generic_wombatmid", "sedomega_cal", "sedomega_cal", "oceanbgc-2d-sedomega_cal-1-monthly-mean-y%4yr", "all", "average", "none", 2
+
+
+# daily 2d diagnostic BGC fields
