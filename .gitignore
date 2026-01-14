@@ -1,0 +1,5 @@
+data/
+figures/
+make_output_for_evaluation*.jnl
+mom5_access*
+scripts/.ipynb_checkpoints
